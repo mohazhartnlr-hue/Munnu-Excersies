@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" role="img" aria-label="Munawwir gymnastic pose logo">
+  <rect width="100" height="100" rx="24" fill="#0d0d11"/>
+  <rect x="2" y="2" width="96" height="96" rx="22" stroke="#24242b" stroke-width="1.25"/>
+  <!-- Minimalist ground arc -->
+  <path d="M24 78 Q50 71 76 78" stroke="#d9f94b" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Supporting leg -->
+  <path d="M47 71 Q48 56 50 44" stroke="#f4f4f5" stroke-width="4.4" stroke-linecap="round"/>
+  <!-- Arched torso + swept-back extended leg -->
+  <path d="M21 43 Q37 46 50 44 Q60 41 66 31" stroke="#f4f4f5" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Elevated front arm sweeping upward -->
+  <path d="M58 37 Q67 30 77 25" stroke="#d9f94b" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- Head poised above shoulder -->
+  <circle cx="63" cy="21" r="5.2" fill="#f4f4f5"/>
+</svg>
